@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+
+    <style>
+        /* Estilos generales para toda la página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5; /* Un fondo gris claro */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ocupa toda la altura de la pantalla */
+        }
+
+        /* Estilo para el contenedor principal */
+        .contenedor {
+            width: 80%;
+            max-width: 600px;
+            background-color: #ffffff; /* Fondo blanco para la tarjeta */
+            padding: 30px;
+            border-radius: 10px; /* Bordes redondeados */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+            text-align: center;
+        }
+
+        /* Estilo para el título principal */
+        h1 {
+            color: #007bff; /* Un color azul */
+        }
+
+        /* Estilo para los párrafos */
+        p {
+            font-size: 1.1em;
+            line-height: 1.6; /* Espacio entre líneas */
+        }
+
+        /* Estilo para el botón */
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #007bff; /* Mismo azul que el título */
+            color: #ffffff; /* Texto blanco */
+            text-decoration: none; /* Quita el subrayado de enlace */
+            border-radius: 5px;
+            transition: background-color 0.3s ease; /* Transición suave al pasar el mouse */
+        }
+
+        /* Efecto al pasar el mouse sobre el botón */
+        .boton:hover {
+            background-color: #0056b3; /* Un azul más oscuro */
+        }
+    </style>
+    </head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>¡Hola, Mundo!</h1>
+        <p>
+            Esta es una página web de ejemplo que tiene su <strong>HTML</strong> 
+            y su <strong>CSS</strong> en el mismo archivo.
+        </p>
+        <p>
+            Los estilos están definidos dentro de la etiqueta <code>&lt;style&gt;</code> 
+            en el <code>&lt;head&gt;</code>.
+        </p>
+        <a href="#" class="boton">Haz Clic Aquí</a>
+    </div>
+
+</body>
+</html>
